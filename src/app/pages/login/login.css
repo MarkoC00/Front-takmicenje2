@@ -1,0 +1,152 @@
+.login-page-container{
+    width: 97.5vw;
+    height: 95vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: start;
+}
+
+.toggle-container{
+    display: flex;
+    width: 100%;
+    justify-content: end;
+    align-items: end;
+    height: 5vh;
+}
+
+.login-card-container{
+    height: 90vh;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.login-card{
+    box-shadow: 0 0 20px var(--box-shadow);
+    background-color: var(--bg-color);
+    border-radius: 20px;
+}
+
+.tabs button{
+    height: 3em; width: 11em;
+    border: 0px solid white;
+    border-radius: 16px 16px 0 0;
+    background-color: var(--secundary-bg);
+
+    color: var(--text-color);
+
+    font-size: large;
+    font-weight: bold;
+
+    cursor: pointer;
+}
+.tabs button.active{
+    background-color: var(--bg-color);
+}
+.tabs{
+    background-color: var(--secundary-bg);
+    border-radius: 20px 20px 0 0;
+}
+
+form{
+    margin: 0 2em;
+    margin-top: 2em;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+input{
+    font-size: medium;
+    color: var(--text-color);
+
+    height: 40px;
+    border: 0px solid transparent;
+    margin-left: 10px;
+    padding: 0.5em;
+    width: 75%;
+
+    background-color: transparent;
+    border: transparent;
+}
+input:focus{
+    outline: none;
+    box-shadow: none;
+}
+
+.input-container{
+    width: 300px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+
+    margin-bottom: 15px;
+    padding: 0px 10px;
+
+    border: 0px solid transparent;
+    border-radius: 25px;
+
+    background-color: var(--secundary-bg);
+    color: var(--text-color);
+}
+.input-container button{
+    background-color: transparent;
+    border: 0px solid transparent;
+}
+
+.show-pass{
+    cursor: pointer;
+}
+
+form button{
+    font-size: large;
+    font-weight: bold;
+    padding: 0.5em 1.75em;
+
+    margin-top: 15px;
+    margin-bottom: 10px;
+    border: 0px solid transparent;
+    border-radius: 25px;
+
+    color: var(--text-color);
+    background-color: var(--secundary-bg);
+
+    cursor: pointer;
+}
+form a{
+    text-decoration: none;
+    color: var(--secundary-bg);
+    margin-top: 10px;
+    margin-bottom: 10px;
+}
+
+.acc-info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;    
+}
+.acc-info button{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center; 
+}
+.club-info{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+svg{
+    cursor: pointer;
+    user-select: none;
+}

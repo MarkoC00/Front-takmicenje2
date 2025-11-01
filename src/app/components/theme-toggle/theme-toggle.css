@@ -1,0 +1,46 @@
+.theme-toggle {
+  position: relative;
+  display: inline-block;
+  width: 60px;
+  height: 30px;
+}
+
+.theme-toggle input {
+  opacity: 0;
+  width: 0;
+  height: 0;
+}
+
+.slider {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: #ffffff; /* svetla pozadina */
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background-color 0.4s;
+}
+
+.slider::before {
+  content: "";
+  position: absolute;
+  height: 22px;
+  width: 22px;
+  left: 4px;
+  top: 4px;
+  background-color: #2e2e2e; /* crno dugme */
+  border-radius: 50%;
+  transition: transform 0.4s, background-color 0.4s;
+}
+
+/* Kad je čekirano - dark mode vizuelno */
+.theme-toggle input:checked + .slider {
+  background-color: #333333;
+}
+
+.theme-toggle input:checked + .slider::before {
+  transform: translateX(30px);
+  background-color: #efefef; /* belo dugme */
+}
